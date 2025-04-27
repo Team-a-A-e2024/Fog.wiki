@@ -1,0 +1,3 @@
+- User story is tested
+- All non-functional requirements are met (if possible)
+- Pull Requestet has been approved by a Tech Lead and merged into Master branch
