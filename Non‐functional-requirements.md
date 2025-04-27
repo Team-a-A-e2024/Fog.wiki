@@ -1,0 +1,4 @@
+- [ ] Mockup in Figma
+- [ ] Orders, customers etc. should be saved in a database
+- [ ] Database should be normalized on 3rd normal form unless something else makes more sense
+- [ ] Website should work on a normal monitor as well as on a mobile phone (iPhone 12)
