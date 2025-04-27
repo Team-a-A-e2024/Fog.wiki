@@ -1,5 +1,5 @@
 - [ ] ERD
-- [ ] Website hosted and running on the web
+- [ ] Website hosted and running on Digital Ocean
 - [ ] MVP (minimum viable product) user stories
 - [ ] [Report](https://docs.google.com/document/d/1y8hCdznXE6uz7bNkmuLgmcIJjmB_0UKYtyYjgvIKkZA/edit?usp=sharing)
-- [ ] 2-3 minute Youtube Video with sound
+- [ ] 5 minute Youtube Video with sound
