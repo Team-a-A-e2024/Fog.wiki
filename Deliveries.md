@@ -1,4 +1,3 @@
-- [ ] ERD
 - [ ] Website hosted and running on Digital Ocean
 - [ ] MVP (minimum viable product) user stories
 - [ ] [Report](https://docs.google.com/document/d/1y8hCdznXE6uz7bNkmuLgmcIJjmB_0UKYtyYjgvIKkZA/edit?usp=sharing)
