@@ -2,6 +2,7 @@
 - [ ] AS-IS Activity diagram
 - [ ] TO-BE Activity diagram
 - [ ] Stakeholder analysis
+- [ ] Risk assessment
 - [ ] Domain model
 - [ ] Entity relation diagram (ERD)
 - [ ] Navigation diagram
