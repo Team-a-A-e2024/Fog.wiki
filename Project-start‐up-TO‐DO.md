@@ -3,7 +3,7 @@
 - [X] TO-BE Activity diagram
 - [X] Stakeholder analysis
 - [x] Risk assessment
-- [ ] Domain model
+- [x] Domain model
 - [ ] Entity relation diagram (ERD)
 - [x] Roles
 	- [x] Scrum Master
