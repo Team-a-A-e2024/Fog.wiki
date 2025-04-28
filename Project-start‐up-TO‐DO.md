@@ -5,10 +5,10 @@
 - [x] Risk assessment
 - [ ] Domain model
 - [ ] Entity relation diagram (ERD)
-- [ ] Roles
-	- [ ] Scrum Master
-	- [ ] Product Owner
-	- [ ] Tech Lead
+- [x] Roles
+	- [x] Scrum Master
+	- [x] Product Owner
+	- [x] Tech Lead
 - [ ] Definition of Done
 - [ ] Non-functional requirements
 - [ ] Code Standards
