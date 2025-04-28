@@ -1,7 +1,7 @@
 # Pre-planning
-- [ ] AS-IS Activity diagram
-- [ ] TO-BE Activity diagram
-- [ ] Stakeholder analysis
+- [X] AS-IS Activity diagram
+- [X] TO-BE Activity diagram
+- [X] Stakeholder analysis
 - [ ] Risk assessment
 - [ ] Domain model
 - [ ] Entity relation diagram (ERD)
