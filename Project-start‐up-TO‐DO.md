@@ -2,7 +2,7 @@
 - [X] AS-IS Activity diagram
 - [X] TO-BE Activity diagram
 - [X] Stakeholder analysis
-- [ ] Risk assessment
+- [x] Risk assessment
 - [ ] Domain model
 - [ ] Entity relation diagram (ERD)
 - [ ] Roles
