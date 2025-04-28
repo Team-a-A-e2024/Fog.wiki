@@ -5,7 +5,6 @@
 - [ ] Risk assessment
 - [ ] Domain model
 - [ ] Entity relation diagram (ERD)
-- [ ] Navigation diagram
 - [ ] Roles
 	- [ ] Scrum Master
 	- [ ] Product Owner
