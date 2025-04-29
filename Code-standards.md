@@ -9,4 +9,4 @@
   - Calculations
 - Integration Test on
   - Mappers
-- Branches must be named "feature/" followed by User Story number, e.g. `feature/crud-form`
+- Branches must be named "feature/" followed by User Story name, e.g. `feature/crud-form`
