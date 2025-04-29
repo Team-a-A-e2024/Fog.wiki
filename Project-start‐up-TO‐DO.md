@@ -4,7 +4,7 @@
 - [X] Stakeholder analysis
 - [x] Risk assessment
 - [x] Domain model
-- [ ] Entity relation diagram (ERD)
+- [x] Entity relation diagram (ERD)
 - [x] Roles
 	- [x] Scrum Master
 	- [x] Product Owner
