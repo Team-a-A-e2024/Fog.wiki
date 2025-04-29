@@ -11,7 +11,7 @@
 	- [x] Tech Lead
 - [x] Definition of Done
 - [x] Non-functional requirements
-- [ ] Code Standards
+- [x] Code Standards
 - [ ] Figma design
 - [ ] Create US
 
