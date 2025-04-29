@@ -1,3 +1,5 @@
 - User story is tested
 - All [non-functional requirements](https://github.com/Team-a-A-e2024/Fog/wiki/Non%E2%80%90functional-requirements) are met (if possible)
+- All acceptance criteria in User Story is met
 - Pull Requestet has been approved by a Tech Lead and merged into Master branch
+- No critical bugs
