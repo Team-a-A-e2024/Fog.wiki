@@ -10,7 +10,7 @@
 	- [x] Product Owner
 	- [x] Tech Lead
 - [x] Definition of Done
-- [ ] Non-functional requirements
+- [x] Non-functional requirements
 - [ ] Code Standards
 - [ ] Figma design
 - [ ] Create US
