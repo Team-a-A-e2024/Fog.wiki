@@ -9,7 +9,7 @@
 	- [x] Scrum Master
 	- [x] Product Owner
 	- [x] Tech Lead
-- [ ] Definition of Done
+- [x] Definition of Done
 - [ ] Non-functional requirements
 - [ ] Code Standards
 - [ ] Figma design
