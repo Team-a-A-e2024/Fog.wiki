@@ -12,10 +12,10 @@
 - [x] Definition of Done
 - [x] Non-functional requirements
 - [x] Code Standards
-- [ ] Figma design
-- [ ] Create US
+- [x] Figma design
+- [x] Create US
 
 # Planning
-- [ ] Planning Poker
-- [ ] Task delegation
-	- [ ] Subtask creation
+- [x] Planning Poker
+- [x] Task delegation
+	- [x] Subtask creation
