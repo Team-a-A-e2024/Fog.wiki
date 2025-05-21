@@ -4,9 +4,4 @@
 - Comments before method (unless the method is self explanatory)
 - No double spaces/empty lines
 - Methods and variables must be self explanatory (no abbreviations, one-letter variables etc.)
-- Unit Test on
-  - Business rules/requirements
-  - Calculations
-- Integration Test on
-  - Mappers
 - Branches must be named "feature/" followed by User Story name, e.g. `feature/crud-form`
