@@ -3,3 +3,8 @@
 - All acceptance criteria in User Story is met
 - Pull Requestet has been approved by a Tech Lead and merged into Master branch
 - No critical bugs
+- Unit Test on
+  - Business rules/requirements
+  - Calculations
+- Integration Test on
+  - Mappers
